@@ -1,0 +1,9 @@
+{
+  "parent": "minecraft:block/orientable_with_bottom",
+  "textures": {
+    "bottom": "cookingdelight:item/stove_bottom",
+    "front": "cookingdelight:item/stove_front",
+    "side": "cookingdelight:item/stove_side",
+    "top": "cookingdelight:item/stove_top"
+  }
+}
