@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "winter:puhovik"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "winter:puhovik"
+      }
+    ]
+  }
+}

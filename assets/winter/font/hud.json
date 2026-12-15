@@ -1,0 +1,49 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "winter:font/cold.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        "\ue100"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "winter:font/heat.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        "\ue101"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "winter:font/radiation.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        "\ue102"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "winter:font/shield.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        "\ue103"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "winter:font/warm.png",
+      "ascent": 10,
+      "height": 12,
+      "chars": [
+        "\ue104"
+      ]
+    }
+  ]
+}
