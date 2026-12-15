@@ -1,0 +1,131 @@
+{
+  "format_version": "1.21.6",
+  "texture_size": [
+    64,
+    64
+  ],
+  "textures": {
+    "0": "cookingdelight:item/crop/gold_grape_crop",
+    "particle": "cookingdelight:item/crop/particle_1"
+  },
+  "elements": [
+    {
+      "name": "stage2",
+      "from": [
+        7.75,
+        3,
+        -1.35
+      ],
+      "to": [
+        7.75,
+        21,
+        16.65
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          7.75,
+          13,
+          7.65
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            8,
+            0,
+            12,
+            5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            8,
+            0,
+            12,
+            5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "stage2",
+      "from": [
+        7.75,
+        3,
+        -1.35
+      ],
+      "to": [
+        7.75,
+        21,
+        16.65
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          7.75,
+          13,
+          7.65
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            8,
+            0,
+            12,
+            5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            8,
+            0,
+            12,
+            5
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "groups": [
+    {
+      "name": "stage2",
+      "origin": [
+        0,
+        0,
+        0
+      ],
+      "color": 2,
+      "children": [
+        0,
+        1
+      ]
+    }
+  ],
+  "display": {
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}
