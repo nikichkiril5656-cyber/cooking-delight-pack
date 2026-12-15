@@ -1,0 +1,25 @@
+{
+  "block.cooking_pot.boil_soup": {
+    "sounds": [
+      {
+        "name": "cookingdelight:boil_soup1"
+      },
+      {
+        "name": "cookingdelight:boil_soup2"
+      },
+      {
+        "name": "cookingdelight:boil_soup3"
+      }
+    ]
+  },
+  "block.cooking_pot.boil_water": {
+    "sounds": [
+      {
+        "name": "cookingdelight:boil_water1"
+      },
+      {
+        "name": "cookingdelight:boil_water2"
+      }
+    ]
+  }
+}
