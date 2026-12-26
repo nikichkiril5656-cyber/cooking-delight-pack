@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "cookingdelight:item/station/vat_bottom",
+    "side": "cookingdelight:item/station/vat_side",
+    "top": "cookingdelight:item/station/vat_top"
+  }
+}

@@ -1,0 +1,282 @@
+{
+  "texture_size": [
+    64,
+    64
+  ],
+  "textures": {
+    "vine": "cookingdelight:item/crop/warped_grapevine_trellis",
+    "particle": "cookingdelight:item/crop/warped_grapevine_trellis",
+    "fruit": "cookingdelight:item/crop/warped_grape_crop"
+  },
+  "elements": [
+    {
+      "name": "stage3",
+      "from": [
+        6,
+        0,
+        6
+      ],
+      "to": [
+        10,
+        16,
+        10
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          0,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13.5,
+            0,
+            14.5,
+            4
+          ],
+          "texture": "#vine"
+        },
+        "east": {
+          "uv": [
+            13.5,
+            0,
+            14.5,
+            4
+          ],
+          "texture": "#vine"
+        },
+        "south": {
+          "uv": [
+            13.5,
+            0,
+            14.5,
+            4
+          ],
+          "texture": "#vine"
+        },
+        "west": {
+          "uv": [
+            13.5,
+            0,
+            14.5,
+            4
+          ],
+          "texture": "#vine"
+        },
+        "up": {
+          "uv": [
+            12.5,
+            4,
+            13.5,
+            5
+          ],
+          "texture": "#vine"
+        },
+        "down": {
+          "uv": [
+            12.5,
+            4,
+            13.5,
+            5
+          ],
+          "texture": "#vine"
+        }
+      }
+    },
+    {
+      "name": "stage3",
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        8
+      ],
+      "shade_direction_override": "up",
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": true
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8.5,
+            4,
+            12.5,
+            8
+          ],
+          "texture": "#vine"
+        },
+        "south": {
+          "uv": [
+            8.5,
+            4,
+            12.5,
+            8
+          ],
+          "texture": "#vine"
+        }
+      }
+    },
+    {
+      "name": "stage3",
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        8
+      ],
+      "shade_direction_override": "up",
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          8,
+          8,
+          8
+        ],
+        "rescale": true
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8.5,
+            4,
+            12.5,
+            8
+          ],
+          "texture": "#vine"
+        },
+        "south": {
+          "uv": [
+            8.5,
+            4,
+            12.5,
+            8
+          ],
+          "texture": "#vine"
+        }
+      }
+    },
+    {
+      "name": "stage5",
+      "from": [
+        7.75,
+        -1,
+        -1.35
+      ],
+      "to": [
+        7.75,
+        17,
+        16.65
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "y",
+        "origin": [
+          7.75,
+          9,
+          7.65
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            4,
+            8,
+            8,
+            13
+          ],
+          "texture": "#fruit"
+        },
+        "west": {
+          "uv": [
+            4,
+            8,
+            8,
+            13
+          ],
+          "texture": "#fruit"
+        }
+      }
+    },
+    {
+      "name": "stage5",
+      "from": [
+        7.75,
+        -1,
+        -1.35
+      ],
+      "to": [
+        7.75,
+        17,
+        16.65
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "y",
+        "origin": [
+          7.75,
+          9,
+          7.65
+        ]
+      },
+      "faces": {
+        "east": {
+          "uv": [
+            4,
+            8,
+            8,
+            13
+          ],
+          "texture": "#fruit"
+        },
+        "west": {
+          "uv": [
+            4,
+            8,
+            8,
+            13
+          ],
+          "texture": "#fruit"
+        }
+      }
+    }
+  ],
+  "display": {
+    "fixed": {
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        0
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ]
+    }
+  }
+}

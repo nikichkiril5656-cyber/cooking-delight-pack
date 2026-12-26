@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cookingdelight:item/bacon_wrapped_sausage_on_a_stick"
+  }
+}

@@ -1,0 +1,1 @@
+{"textures": {"juice": "cookingdelight:item/juice/warped_grape_juice_still", "particle": "cookingdelight:item/juice/warped_grape_juice_still"}, "elements": [{"from": [2, 2, 2], "to": [14, 2, 14], "shade": false, "faces": {"up": {"uv": [0, 0, 16, 16], "texture": "#juice"}}}], "display": {"fixed": {"rotation": [0, 0, 0], "translation": [0, 0, 0], "scale": [1, 1, 1]}}}

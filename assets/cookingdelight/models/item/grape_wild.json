@@ -1,112 +1,94 @@
 {
-  "format_version": "1.21.6",
-  "texture_size": [
-    64,
-    64
-  ],
   "textures": {
-    "0": "cookingdelight:item/crop/grape_crop",
-    "particle": "cookingdelight:item/crop/particle_3"
+    "cross": "cookingdelight:item/crop/wild_grapevine_plant",
+    "particle": "cookingdelight:item/crop/wild_grapevine_plant"
   },
   "elements": [
     {
-      "name": "stage5",
       "from": [
-        7.75,
-        3,
-        -1.35
+        0.8,
+        0,
+        8
       ],
       "to": [
-        7.75,
-        21,
-        16.65
+        15.2,
+        16,
+        8
       ],
       "rotation": {
         "angle": 45,
         "axis": "y",
         "origin": [
-          7.75,
-          13,
-          7.65
-        ]
+          8,
+          8,
+          8
+        ],
+        "rescale": true
       },
+      "shade": false,
       "faces": {
-        "east": {
+        "north": {
           "uv": [
-            4,
-            8,
-            8,
-            13
+            0,
+            0,
+            16,
+            16
           ],
-          "texture": "#0"
+          "texture": "#cross"
         },
-        "west": {
+        "south": {
           "uv": [
-            4,
-            8,
-            8,
-            13
+            0,
+            0,
+            16,
+            16
           ],
-          "texture": "#0"
+          "texture": "#cross"
         }
       }
     },
     {
-      "name": "stage5",
       "from": [
-        7.75,
-        3,
-        -1.35
+        8,
+        0,
+        0.8
       ],
       "to": [
-        7.75,
-        21,
-        16.65
+        8,
+        16,
+        15.2
       ],
       "rotation": {
-        "angle": -45,
+        "angle": 45,
         "axis": "y",
         "origin": [
-          7.75,
-          13,
-          7.65
-        ]
+          8,
+          8,
+          8
+        ],
+        "rescale": true
       },
+      "shade": false,
       "faces": {
         "east": {
           "uv": [
-            4,
-            8,
-            8,
-            13
+            0,
+            0,
+            16,
+            16
           ],
-          "texture": "#0"
+          "texture": "#cross"
         },
         "west": {
           "uv": [
-            4,
-            8,
-            8,
-            13
+            0,
+            0,
+            16,
+            16
           ],
-          "texture": "#0"
+          "texture": "#cross"
         }
       }
-    }
-  ],
-  "groups": [
-    {
-      "name": "stage5",
-      "origin": [
-        0,
-        0,
-        0
-      ],
-      "color": 5,
-      "children": [
-        0,
-        1
-      ]
     }
   ],
   "display": {

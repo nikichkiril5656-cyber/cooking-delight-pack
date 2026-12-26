@@ -1,0 +1,60 @@
+name: Pack
+
+on:
+  pull_request:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pack-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  pack:
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check
+        run: python3 tools/pack.py check
+
+      - name: Build and compare with the latest release
+        id: build
+        run: |
+          python3 tools/pack.py build CookingDelightPack.zip
+          latest=$(gh release list --limit 100 --json tagName --jq '.[].tagName' | grep -E '^[0-9]+\.[0-9]+\.[0-9]+$' | sort -V | tail -1)
+          release=true
+          if [ -n "$latest" ]; then
+            gh release download "$latest" --pattern CookingDelightPack.zip --output latest.zip
+            report=$(python3 tools/pack.py diff latest.zip)
+            printf '## Сравнение с %s\n```\n%s\n```\n' "$latest" "$report" >> "$GITHUB_STEP_SUMMARY"
+            echo "$report"
+            case "$report" in "Добавлено: 0, удалено: 0, изменено: 0"*) release=false ;; esac
+            next=$(echo "$latest" | awk -F. '{print $1"."$2"."$3+1}')
+          else
+            next=1.0.0
+          fi
+          echo "release=$release" >> "$GITHUB_OUTPUT"
+          echo "tag=$next" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CookingDelightPack
+          path: CookingDelightPack.zip
+
+      - name: Release
+        if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && steps.build.outputs.release == 'true'
+        env:
+          TAG: ${{ steps.build.outputs.tag }}
+        run: |
+          sha=$(sha1sum CookingDelightPack.zip | cut -d' ' -f1)
+          url="https://github.com/$GITHUB_REPOSITORY/releases/download/$TAG/CookingDelightPack.zip"
+          printf 'Строки для server.properties (после замены перезапусти сервер):\n```\nresource-pack=%s\nresource-pack-sha1=%s\n```\n' "$url" "$sha" > notes.md
+          gh release create "$TAG" CookingDelightPack.zip --title "$TAG" --notes-file notes.md --target "$GITHUB_SHA"
+          cat notes.md >> "$GITHUB_STEP_SUMMARY"
