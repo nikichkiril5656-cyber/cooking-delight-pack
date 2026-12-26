@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cookingdelight:item/charred_marshmallow_on_a_stick"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cookingdelight:item/hotdog_with_nether_salad"
+  }
+}

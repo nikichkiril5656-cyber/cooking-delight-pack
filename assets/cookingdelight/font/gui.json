@@ -69,6 +69,42 @@
       "chars": [
         "\ue006"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cookingdelight:font/shaker_gui.png",
+      "ascent": 13,
+      "height": 185,
+      "chars": [
+        "\ue007"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cookingdelight:font/duel_gui.png",
+      "ascent": 13,
+      "height": 221,
+      "chars": [
+        "\ue008"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cookingdelight:font/oven_gui.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue009"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "cookingdelight:font/vat_gui.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue00a"
+      ]
     }
   ]
 }

@@ -1,0 +1,1 @@
+{"model":{"type":"composite","models":[{"type":"model","model":"bettermodel:c/9e","tints":[{"type":"custom_model_data","default":16777215}]},{"type":"model","model":"bettermodel:c/af","tints":[{"type":"custom_model_data","default":16777215}]},{"type":"model","model":"bettermodel:c/bf","tints":[{"type":"custom_model_data","default":16777215}]}]}}

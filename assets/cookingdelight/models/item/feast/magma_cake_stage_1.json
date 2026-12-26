@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:block/cake_slice1",
+  "textures": {
+    "particle": "cookingdelight:item/feast/magma_cake_inner",
+    "bottom": "cookingdelight:item/feast/magma_cake",
+    "top": "cookingdelight:item/feast/magma_cake",
+    "side": "cookingdelight:item/feast/magma_cake_side",
+    "inside": "cookingdelight:item/feast/magma_cake_inner"
+  }
+}
