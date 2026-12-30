@@ -1,0 +1,6 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "thermal:block/duct/item_duct_plug_east"
+ }
+}

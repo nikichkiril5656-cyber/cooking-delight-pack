@@ -1,0 +1,77 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "particle": "thermal:block/fluid_duct_windowed",
+  "servo": "thermal:block/servo_attachment"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    12,
+    4
+   ],
+   "to": [
+    12,
+    16,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      4,
+      4,
+      6
+     ],
+     "texture": "#servo"
+    },
+    "east": {
+     "uv": [
+      4,
+      4,
+      8,
+      6
+     ],
+     "texture": "#servo"
+    },
+    "south": {
+     "uv": [
+      8,
+      4,
+      12,
+      6
+     ],
+     "texture": "#servo"
+    },
+    "west": {
+     "uv": [
+      12,
+      4,
+      16,
+      6
+     ],
+     "texture": "#servo"
+    },
+    "up": {
+     "uv": [
+      4,
+      0,
+      8,
+      4
+     ],
+     "texture": "#servo"
+    },
+    "down": {
+     "uv": [
+      8,
+      0,
+      12,
+      4
+     ],
+     "texture": "#servo"
+    }
+   }
+  }
+ ]
+}

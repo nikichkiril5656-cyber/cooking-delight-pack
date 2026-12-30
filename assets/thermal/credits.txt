@@ -11,3 +11,6 @@ Machine, dynamo, energy cell and part textures are from Thermal Core by Team CoF
 
 GUI backgrounds and indicators (textures/font, textures/item/gui) are made from CoFH Core
 by Team CoFH; dynamo coil textures are from Thermal Core. All rights belong to Team CoFH.
+
+Duct models and textures (textures/block/*duct*, servo_attachment) are from Thermal Dynamics
+by Team CoFH (https://github.com/CoFH/ThermalDynamics). All rights belong to Team CoFH.
