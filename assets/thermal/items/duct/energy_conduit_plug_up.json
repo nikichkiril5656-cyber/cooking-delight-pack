@@ -1,0 +1,6 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "thermal:block/duct/energy_conduit_plug_up"
+ }
+}

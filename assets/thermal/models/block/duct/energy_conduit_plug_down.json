@@ -1,0 +1,81 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "plug": "thermal:block/energy_duct_connector",
+  "particle": "thermal:block/energy_duct"
+ },
+ "elements": [
+  {
+   "from": [
+    4,
+    0,
+    4
+   ],
+   "to": [
+    12,
+    4,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      0,
+      4,
+      4,
+      6
+     ],
+     "rotation": 180,
+     "texture": "#plug"
+    },
+    "east": {
+     "uv": [
+      4,
+      4,
+      8,
+      6
+     ],
+     "rotation": 180,
+     "texture": "#plug"
+    },
+    "south": {
+     "uv": [
+      8,
+      4,
+      12,
+      6
+     ],
+     "rotation": 180,
+     "texture": "#plug"
+    },
+    "west": {
+     "uv": [
+      12,
+      4,
+      16,
+      6
+     ],
+     "rotation": 180,
+     "texture": "#plug"
+    },
+    "up": {
+     "uv": [
+      8,
+      0,
+      12,
+      4
+     ],
+     "texture": "#plug"
+    },
+    "down": {
+     "uv": [
+      4,
+      0,
+      8,
+      4
+     ],
+     "texture": "#plug"
+    }
+   }
+  }
+ ]
+}
