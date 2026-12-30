@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/magmatic_dynamo",
+    "down": "thermal:block/magmatic_dynamo",
+    "north": "thermal:block/magmatic_dynamo_side",
+    "south": "thermal:block/magmatic_dynamo_side",
+    "east": "thermal:block/magmatic_dynamo_side",
+    "west": "thermal:block/magmatic_dynamo_side",
+    "particle": "thermal:block/magmatic_dynamo_side"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/stirling_dynamo",
+    "down": "thermal:block/stirling_dynamo",
+    "north": "thermal:block/stirling_dynamo_side",
+    "south": "thermal:block/stirling_dynamo_side",
+    "east": "thermal:block/stirling_dynamo_side",
+    "west": "thermal:block/stirling_dynamo_side",
+    "particle": "thermal:block/stirling_dynamo_side"
+  }
+}
