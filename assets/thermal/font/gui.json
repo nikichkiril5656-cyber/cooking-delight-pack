@@ -1,0 +1,74 @@
+{
+  "providers": [
+    {
+      "type": "space",
+      "advances": {
+        "\uf808": -8,
+        "\uf809": -169
+      }
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_machine.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue100"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_smelter.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue101"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_press.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue102"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_dynamo.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue103"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_cell.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue104"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_heater.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue105"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_coal_heater.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue106"
+      ]
+    }
+  ]
+}
