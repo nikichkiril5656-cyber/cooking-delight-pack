@@ -5,3 +5,6 @@ Heater textures and the fuel_deplete sound (textures/block/boiler_*, textures/bl
 sounds/) are from Cold Sweat by Momo Softworks (https://github.com/Momo-Softworks/Cold-Sweat),
 licensed under GNU GPL 3.0, see license-gpl-3.0.txt. The electric heater textures were combined
 from several layers for this pack.
+
+Machine, dynamo, energy cell and part textures are from Thermal Core by Team CoFH
+(https://github.com/CoFH/ThermalCore). All rights belong to Team CoFH.

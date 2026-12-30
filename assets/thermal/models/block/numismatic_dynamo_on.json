@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/numismatic_dynamo_active",
+    "down": "thermal:block/numismatic_dynamo_active",
+    "north": "thermal:block/numismatic_dynamo_side_active",
+    "south": "thermal:block/numismatic_dynamo_side_active",
+    "east": "thermal:block/numismatic_dynamo_side_active",
+    "west": "thermal:block/numismatic_dynamo_side_active",
+    "particle": "thermal:block/numismatic_dynamo_side_active"
+  }
+}
