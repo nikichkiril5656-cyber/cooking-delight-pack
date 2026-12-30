@@ -1,0 +1,7 @@
+{
+  "heater.fuel_deplete": {
+    "sounds": [
+      "thermal:fuel_deplete"
+    ]
+  }
+}

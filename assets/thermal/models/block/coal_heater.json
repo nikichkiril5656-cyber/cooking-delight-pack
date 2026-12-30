@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "thermal:block/boiler_bottom",
+    "up": "thermal:block/boiler_top",
+    "north": "thermal:block/boiler_front",
+    "east": "thermal:block/boiler_side",
+    "south": "thermal:block/boiler_side",
+    "west": "thermal:block/boiler_side",
+    "particle": "thermal:block/boiler_top"
+  }
+}
