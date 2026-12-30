@@ -1,2 +1,7 @@
 Textures in assets/thermal are from Thermal Foundation by Team CoFH.
 Used on this server with permission. All rights belong to Team CoFH.
+
+Heater textures and the fuel_deplete sound (textures/block/boiler_*, textures/block/electric_heater*,
+sounds/) are from Cold Sweat by Momo Softworks (https://github.com/Momo-Softworks/Cold-Sweat),
+licensed under GNU GPL 3.0, see license-gpl-3.0.txt. The electric heater textures were combined
+from several layers for this pack.
