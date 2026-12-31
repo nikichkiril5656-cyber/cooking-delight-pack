@@ -2,29 +2,108 @@
   "gui_light": "front",
   "textures": {
     "f": "minecraft:block/lava_still",
+    "m": "thermal:block/fluid_mark",
     "particle": "minecraft:block/lava_still"
+  },
+  "display": {
+    "gui": {
+      "scale": [
+        1.3333333333333333,
+        1.3333333333333333,
+        1
+      ]
+    }
   },
   "elements": [
     {
       "from": [
-        1,
-        -12,
+        2.0,
+        -14.5,
         8
       ],
       "to": [
-        15,
-        -10,
+        14.0,
+        -12.25,
         8
       ],
       "faces": {
         "south": {
           "uv": [
-            1,
-            14,
-            15,
+            0,
+            13,
+            16,
             16
           ],
           "texture": "#f"
+        }
+      }
+    },
+    {
+      "from": [
+        2.0,
+        18.5,
+        8.5
+      ],
+      "to": [
+        8.0,
+        19.25,
+        8.5
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#m"
+        }
+      }
+    },
+    {
+      "from": [
+        2.0,
+        7.25,
+        8.5
+      ],
+      "to": [
+        14.0,
+        8.0,
+        8.5
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#m"
+        }
+      }
+    },
+    {
+      "from": [
+        2.0,
+        -4.0,
+        8.5
+      ],
+      "to": [
+        8.0,
+        -3.25,
+        8.5
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#m"
         }
       }
     }
