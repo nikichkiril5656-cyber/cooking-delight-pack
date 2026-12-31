@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/water_gen_top_active",
+    "down": "thermal:block/water_gen_bottom",
+    "north": "thermal:block/water_gen_active",
+    "south": "thermal:block/water_gen_side_active",
+    "east": "thermal:block/water_gen_side_active",
+    "west": "thermal:block/water_gen_side_active",
+    "particle": "thermal:block/water_gen_side_active"
+  }
+}

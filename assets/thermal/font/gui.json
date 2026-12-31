@@ -87,6 +87,42 @@
       "chars": [
         "\ue108"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_tank.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue109"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_crucible.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue10a"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_chiller.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue10b"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_magmatic.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue10c"
+      ]
     }
   ]
 }

@@ -1,0 +1,32 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "f": "minecraft:block/lava_still",
+    "particle": "minecraft:block/lava_still"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        -12,
+        8
+      ],
+      "to": [
+        15,
+        2,
+        8
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            1,
+            2,
+            15,
+            16
+          ],
+          "texture": "#f"
+        }
+      }
+    }
+  ]
+}

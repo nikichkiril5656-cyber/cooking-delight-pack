@@ -1,0 +1,81 @@
+{
+ "parent": "minecraft:block/block",
+ "textures": {
+  "plug": "thermal:block/fluid_duct_connector",
+  "particle": "thermal:block/fluid_duct"
+ },
+ "elements": [
+  {
+   "from": [
+    12,
+    4,
+    4
+   ],
+   "to": [
+    16,
+    12,
+    12
+   ],
+   "faces": {
+    "north": {
+     "uv": [
+      12,
+      4,
+      16,
+      6
+     ],
+     "rotation": 270,
+     "texture": "#plug"
+    },
+    "east": {
+     "uv": [
+      4,
+      0,
+      8,
+      4
+     ],
+     "texture": "#plug"
+    },
+    "south": {
+     "uv": [
+      0,
+      4,
+      4,
+      6
+     ],
+     "rotation": 90,
+     "texture": "#plug"
+    },
+    "west": {
+     "uv": [
+      8,
+      0,
+      12,
+      4
+     ],
+     "texture": "#plug"
+    },
+    "up": {
+     "uv": [
+      4,
+      4,
+      8,
+      6
+     ],
+     "rotation": 90,
+     "texture": "#plug"
+    },
+    "down": {
+     "uv": [
+      8,
+      4,
+      12,
+      6
+     ],
+     "rotation": 90,
+     "texture": "#plug"
+    }
+   }
+  }
+ ]
+}

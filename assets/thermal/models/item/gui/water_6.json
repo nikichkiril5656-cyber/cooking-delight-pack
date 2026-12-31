@@ -1,0 +1,33 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "f": "minecraft:block/water_still",
+    "particle": "minecraft:block/water_still"
+  },
+  "elements": [
+    {
+      "from": [
+        1,
+        -12,
+        8
+      ],
+      "to": [
+        15,
+        0,
+        8
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            1,
+            4,
+            15,
+            16
+          ],
+          "texture": "#f",
+          "tintindex": 0
+        }
+      }
+    }
+  ]
+}

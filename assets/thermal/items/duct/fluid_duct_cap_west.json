@@ -1,0 +1,6 @@
+{
+ "model": {
+  "type": "minecraft:model",
+  "model": "thermal:block/duct/fluid_duct_cap_west"
+ }
+}
