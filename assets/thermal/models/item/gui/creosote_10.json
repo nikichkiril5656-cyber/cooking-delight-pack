@@ -1,0 +1,134 @@
+{
+  "gui_light": "front",
+  "textures": {
+    "f": "thermal:block/creosote_still",
+    "m": "thermal:block/fluid_mark",
+    "particle": "thermal:block/creosote_still"
+  },
+  "display": {
+    "gui": {
+      "scale": [
+        1.0,
+        1.0,
+        1
+      ]
+    }
+  },
+  "elements": [
+    {
+      "from": [
+        0,
+        -12,
+        8
+      ],
+      "to": [
+        16,
+        4,
+        8
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#f"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        4,
+        8
+      ],
+      "to": [
+        16,
+        8,
+        8
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            12,
+            16,
+            16
+          ],
+          "texture": "#f"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        17,
+        8.5
+      ],
+      "to": [
+        8,
+        18,
+        8.5
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#m"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        7,
+        8.5
+      ],
+      "to": [
+        16,
+        8,
+        8.5
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#m"
+        }
+      }
+    },
+    {
+      "from": [
+        0,
+        -3,
+        8.5
+      ],
+      "to": [
+        8,
+        -2,
+        8.5
+      ],
+      "faces": {
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#m"
+        }
+      }
+    }
+  ]
+}

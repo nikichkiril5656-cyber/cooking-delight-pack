@@ -123,6 +123,42 @@
       "chars": [
         "\ue10c"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_settings.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue10d"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_compression.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue10e"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_rock_gen.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue10f"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_collector.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue110"
+      ]
     }
   ]
 }
