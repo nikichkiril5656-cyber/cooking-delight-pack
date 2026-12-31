@@ -1,0 +1,13 @@
+{
+  "oversized_in_gui": true,
+  "model": {
+    "type": "minecraft:model",
+    "model": "thermal:item/gui/water_14",
+    "tints": [
+      {
+        "type": "minecraft:constant",
+        "value": 4159204
+      }
+    ]
+  }
+}
