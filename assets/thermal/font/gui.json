@@ -69,6 +69,24 @@
       "chars": [
         "\ue106"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_board.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue107"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_insolator.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue108"
+      ]
     }
   ]
 }

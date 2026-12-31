@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/advanced_insolator_top_active",
+    "down": "thermal:block/machine_bottom",
+    "north": "thermal:block/insolator_active",
+    "south": "thermal:block/advanced_insolator_side_active",
+    "east": "thermal:block/advanced_insolator_side_active",
+    "west": "thermal:block/advanced_insolator_side_active",
+    "particle": "thermal:block/advanced_insolator_side_active"
+  }
+}
