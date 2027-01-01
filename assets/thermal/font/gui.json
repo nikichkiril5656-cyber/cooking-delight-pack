@@ -177,6 +177,24 @@
       "chars": [
         "\ue112"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_centrifuge.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue113"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_refinery.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue114"
+      ]
     }
   ]
 }
