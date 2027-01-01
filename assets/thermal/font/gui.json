@@ -159,6 +159,24 @@
       "chars": [
         "\ue110"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_fluid_machine.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue111"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_crafter.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue112"
+      ]
     }
   ]
 }
