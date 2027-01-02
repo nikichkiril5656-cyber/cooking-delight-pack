@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/tree_extractor_top_on",
+    "down": "thermal:block/tree_extractor_bottom_on",
+    "north": "thermal:block/tree_extractor_front_on",
+    "south": "thermal:block/tree_extractor_side_on",
+    "east": "thermal:block/tree_extractor_side_on",
+    "west": "thermal:block/tree_extractor_side_on",
+    "particle": "thermal:block/tree_extractor_side_on"
+  }
+}

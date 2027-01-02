@@ -1,0 +1,6 @@
+{
+  "model": {
+    "type": "minecraft:model",
+    "model": "thermal:block/potion_diffuser_on"
+  }
+}

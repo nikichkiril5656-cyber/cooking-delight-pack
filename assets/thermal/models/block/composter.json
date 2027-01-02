@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/composter_top",
+    "down": "thermal:block/composter_bottom",
+    "north": "thermal:block/composter_side",
+    "south": "thermal:block/composter_side",
+    "east": "thermal:block/composter_side",
+    "west": "thermal:block/composter_side",
+    "particle": "thermal:block/composter_side"
+  }
+}

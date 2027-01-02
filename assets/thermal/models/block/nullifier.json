@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/nullifier_top",
+    "down": "thermal:block/nullifier_bottom",
+    "north": "thermal:block/nullifier_front",
+    "south": "thermal:block/nullifier_side",
+    "east": "thermal:block/nullifier_side",
+    "west": "thermal:block/nullifier_side",
+    "particle": "thermal:block/nullifier_side"
+  }
+}

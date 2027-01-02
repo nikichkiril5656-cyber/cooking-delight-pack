@@ -159,6 +159,96 @@
       "chars": [
         "\ue110"
       ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_fluid_machine.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue111"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_crafter.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue112"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_centrifuge.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue113"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_refinery.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue114"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_extractor.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue115"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_condenser.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue116"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_composter.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue117"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_nullifier.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue118"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_diffuser.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue119"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "thermal:font/gui_infuser.png",
+      "ascent": 13,
+      "height": 167,
+      "chars": [
+        "\ue11a"
+      ]
     }
   ]
 }
