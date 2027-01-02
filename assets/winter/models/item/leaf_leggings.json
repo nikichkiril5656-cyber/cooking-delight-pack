@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "winter:item/leaf_leggings",
+    "layer1": "winter:item/leaf_leggings_overlay"
+  }
+}
