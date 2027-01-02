@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/hive_extractor_top",
+    "down": "thermal:block/hive_extractor_bottom",
+    "north": "thermal:block/hive_extractor_front",
+    "south": "thermal:block/hive_extractor_side",
+    "east": "thermal:block/hive_extractor_side",
+    "west": "thermal:block/hive_extractor_side",
+    "particle": "thermal:block/hive_extractor_side"
+  }
+}

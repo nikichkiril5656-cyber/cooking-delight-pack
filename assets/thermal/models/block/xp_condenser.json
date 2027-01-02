@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/xp_condenser_top",
+    "down": "thermal:block/xp_condenser_bottom",
+    "north": "thermal:block/xp_condenser_front",
+    "south": "thermal:block/xp_condenser_side",
+    "east": "thermal:block/xp_condenser_side",
+    "west": "thermal:block/xp_condenser_side",
+    "particle": "thermal:block/xp_condenser_side"
+  }
+}

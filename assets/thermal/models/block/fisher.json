@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "up": "thermal:block/fisher_top",
+    "down": "thermal:block/fisher_bottom",
+    "north": "thermal:block/fisher_front",
+    "south": "thermal:block/fisher_side",
+    "east": "thermal:block/fisher_side",
+    "west": "thermal:block/fisher_side",
+    "particle": "thermal:block/fisher_side"
+  }
+}
