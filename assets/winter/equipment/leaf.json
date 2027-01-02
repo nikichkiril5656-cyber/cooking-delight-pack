@@ -1,0 +1,32 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "dyeable": {
+          "color_when_undyed": -12012264
+        },
+        "texture": "winter:leaf"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -12012264
+        },
+        "texture": "winter:leaf_overlay"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "dyeable": {
+          "color_when_undyed": -12012264
+        },
+        "texture": "winter:leaf"
+      },
+      {
+        "dyeable": {
+          "color_when_undyed": -12012264
+        },
+        "texture": "winter:leaf_overlay"
+      }
+    ]
+  }
+}
